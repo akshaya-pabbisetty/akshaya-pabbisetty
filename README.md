@@ -8,10 +8,7 @@
 
 <a href="https://akshaya-pabbisetty.github.io/"><img src="assets/chat.gif" alt="A text conversation. So what do you do? I send practice emergencies to AI residents. Why? So real people never get a confusing one." width="100%"></a>
 
-<a href="https://akshaya-pabbisetty.github.io/"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="video/about.jpg">
-  <img src="video/about.webp" alt="Windows pop open one by one: CS at George Mason, Honors College, class of 2029. AI researcher. BlogIQ.ai intern. Marketing operations lead for Mason's AI Club. Co-founder of a nonprofit that has taught 150+ students in 30+ countries. Open to internships." width="100%">
-</picture></a>
+<a href="https://akshaya-pabbisetty.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/about.jpg"><img src="video/about.webp" alt="Windows pop open one by one: CS at George Mason, Honors College, class of 2029. AI researcher. BlogIQ.ai intern. Marketing operations lead for Mason's AI Club. Co-founder of a nonprofit that has taught 150+ students in 30+ countries. Open to internships." width="100%"></picture></a>
 
 I write Python, Java, C, TypeScript, JavaScript and R, and build with React, AWS and the Gemini API.
 
@@ -54,10 +51,7 @@ Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), E
 
 <sub>(click a card to open it and play with the projects)</sub>
 
-<a href="https://akshaya-pabbisetty.github.io/#cs367"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="video/cs367.jpg">
-  <img src="video/cs367.webp" alt="A flashcard for Computer Systems flips open and plays through three projects in C: a memory allocator, a CPU scheduler and a text shell" width="100%">
-</picture></a>
+<a href="https://akshaya-pabbisetty.github.io/#cs367"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/cs367.jpg"><img src="video/cs367.webp" alt="A flashcard for Computer Systems flips open and plays through three projects in C: a memory allocator, a CPU scheduler and a text shell" width="100%"></picture></a>
 
 <details>
 <summary>What I did in each project</summary>
@@ -72,10 +66,7 @@ Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), E
 
 <br>
 
-<a href="https://akshaya-pabbisetty.github.io/#cs310"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="video/cs310.jpg">
-  <img src="video/cs310.webp" alt="A flashcard for Data Structures flips open and plays through five projects in Java: a social network, anagrams, a balanced tree, a window manager and the Ant Mill" width="100%">
-</picture></a>
+<a href="https://akshaya-pabbisetty.github.io/#cs310"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/cs310.jpg"><img src="video/cs310.webp" alt="A flashcard for Data Structures flips open and plays through five projects in Java: a social network, anagrams, a balanced tree, a window manager and the Ant Mill" width="100%"></picture></a>
 
 <details>
 <summary>What I did in each project</summary>
@@ -95,10 +86,7 @@ Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), E
 
 <br>
 
-<a href="https://akshaya-pabbisetty.github.io/#cs262"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="video/cs262.jpg">
-  <img src="video/cs262.webp" alt="A flashcard for Low-level C flips open and plays through Minesweeper, a prime number game and lab programs" width="100%">
-</picture></a>
+<a href="https://akshaya-pabbisetty.github.io/#cs262"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/cs262.jpg"><img src="video/cs262.webp" alt="A flashcard for Low-level C flips open and plays through Minesweeper, a prime number game and lab programs" width="100%"></picture></a>
 
 <details>
 <summary>What I did in each project</summary>
@@ -113,10 +101,7 @@ Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), E
 
 <br>
 
-<a href="https://akshaya-pabbisetty.github.io/#cds101"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="video/cds101.jpg">
-  <img src="video/cds101.webp" alt="A flashcard for Data in R flips open and shows that carat explains 85 percent of diamond price, clarity 2 percent and cut 0.3 percent" width="100%">
-</picture></a>
+<a href="https://akshaya-pabbisetty.github.io/#cds101"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/cds101.jpg"><img src="video/cds101.webp" alt="A flashcard for Data in R flips open and shows that carat explains 85 percent of diamond price, clarity 2 percent and cut 0.3 percent" width="100%"></picture></a>
 
 <a href="https://github.com/JDV-GMU/CDS-101_Final_JAD"><b>See this one on GitHub</b></a>. Nearly 54,000 diamonds, a team of three.
 
