@@ -17,27 +17,27 @@ I write Python, Java, C, TypeScript, JavaScript and R, and build with React, AWS
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DriftKing-byte/PoliSim"><img src="assets/research.png" alt="Silicon A/B Testing" width="100%"></a>
+<a href="https://akshaya-pabbisetty.github.io/#research"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/silicon.jpg"><img src="video/silicon.webp" alt="Silicon A/B Testing: one boil water alert becomes four versions, 80 AI residents read each one, and the action-first version is remembered slightly more" width="100%"></picture></a>
 <br><br>
 <b><a href="https://github.com/DriftKing-byte/PoliSim">Silicon A/B Testing for Emergency Alerts</a></b><br>
 We had AI "residents" read 17 emergency alerts, each rewritten three ways. Putting the action first gave a small but steady lift in what they remembered.
 </td>
 <td width="50%" valign="top">
-<a href="https://hollow-twin.vercel.app"><img src="assets/hollow-twin.png" alt="Hollow Twin" width="100%"></a>
+<a href="https://akshaya-pabbisetty.github.io/#hollow"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/hollow.jpg"><img src="video/hollow.webp" alt="Hollow Twin: a 3D city underground, then the family watch Akshaya built getting an I’m OK message through while the network is down" width="100%"></picture></a>
 <br><br>
-<b><a href="https://github.com/akshaya-pabbisetty/hollow-twin">Hollow Twin</a></b> (<a href="https://hollow-twin.vercel.app">live demo</a>)<br>
+<b><a href="https://github.com/akshaya-pabbisetty/hollow-twin">Hollow Twin</a></b> (<a href="https://hollow-twin.vercel.app">live demo</a>, <a href="https://hollow-twin.vercel.app/watch/device/">my 3D watch</a>)<br>
 When the power fails underground, it warns each block before it goes dark, shares what's left fairly, and still gets "I'm OK" home. A team build.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://impiricus.vercel.app"><img src="assets/mediz.png" alt="MediZ" width="100%"></a>
+<a href="https://akshaya-pabbisetty.github.io/#mediz"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/mediz.jpg"><img src="video/mediz.webp" alt="MediZ: a doctor picks a medicine, the patient reads a plain-language guide with sources, and looks up their insurer" width="100%"></picture></a>
 <br><br>
 <b><a href="https://github.com/SandeepMadhavarapu/impiricus">MediZ</a></b> (<a href="https://impiricus.vercel.app">live demo</a>)<br>
 Turns an FDA drug label into a plain-language guide a doctor can send to a patient. Every claim links back to the label. A team build at VTHacks 14, in Next.js and TypeScript.
 </td>
 <td width="50%" valign="top">
-<a href="https://akshaya-pabbisetty.github.io/#color"><img src="assets/color-analysis.png" alt="Color Analysis" width="100%"></a>
+<a href="https://akshaya-pabbisetty.github.io/#color"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/color.jpg"><img src="video/color.webp" alt="Color Analysis: a sketch of taking a selfie, trying on colors and keeping the ones that suit you" width="100%"></picture></a>
 <br><br>
 <b>Color Analysis</b> (in progress)<br>
 Take a selfie and find the colors that suit you. I'm working on it with a friend.
@@ -107,6 +107,6 @@ Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), E
 
 <br>
 
-The videos are small recreations. My class code stays private because of course rules, but if you're interviewing me, I'm happy to walk you through it.
+The class videos are small recreations, while Hollow Twin and MediZ show the real apps. My class code stays private because of course rules, but if you're interviewing me, I'm happy to walk you through it.
 
 <img src="assets/edge.png" alt="" width="100%">
