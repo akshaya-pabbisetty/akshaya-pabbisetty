@@ -124,3 +124,6 @@ Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), E
 
 The videos are small recreations. My class code stays private because of course rules, but if you're interviewing me, I'm happy to walk you through it.
 
+<p align="center"><i>(yes, showering once and never again is O(1))</i></p>
+
+<img src="assets/edge.png" alt="" width="100%">
