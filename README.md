@@ -8,7 +8,7 @@
 
 <a href="https://akshaya-pabbisetty.github.io/"><img src="assets/chat.gif" alt="A text conversation. So what do you do? I send practice emergencies to AI residents. Why? So real people never get a confusing one." width="100%"></a>
 
-<a href="https://akshaya-pabbisetty.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/about.jpg"><img src="video/about.webp" alt="Windows pop open one by one: CS at George Mason, Honors College, class of 2029. AI researcher. BlogIQ.ai intern. Marketing operations lead for Mason's AI Club. Co-founder of a nonprofit that has taught 150+ students in 30+ countries. Open to internships." width="100%"></picture></a>
+<a href="https://akshaya-pabbisetty.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/about.jpg"><img src="video/about.webp" alt="Windows pop open one by one: CS at George Mason, Honors College, class of 2029. AI researcher. Web development intern at the Immigrant Hall of Honor. Marketing operations lead for Mason's AI Club. Building Color Analysis now. Open to internships." width="100%"></picture></a>
 
 I write Python, Java, C, TypeScript, JavaScript and R, and build with React, AWS and the Gemini API.
 
@@ -16,36 +16,46 @@ I write Python, Java, C, TypeScript, JavaScript and R, and build with React, AWS
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <a href="https://akshaya-pabbisetty.github.io/#research"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/silicon.jpg"><img src="video/silicon.webp" alt="Silicon A/B Testing: one boil water alert becomes four versions, 80 AI residents read each one, and the action-first version is remembered slightly more" width="100%"></picture></a>
 <br><br>
 <b><a href="https://github.com/DriftKing-byte/PoliSim">Silicon A/B Testing for Emergency Alerts</a></b><br>
 We had AI "residents" read 17 emergency alerts, each rewritten three ways. Putting the action first gave a small but steady lift in what they remembered.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://akshaya-pabbisetty.github.io/#hollow"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/hollow.jpg"><img src="video/hollow.webp" alt="Hollow Twin: a 3D city underground, then the family watch Akshaya built getting an I’m OK message through while the network is down" width="100%"></picture></a>
 <br><br>
 <b><a href="https://github.com/akshaya-pabbisetty/hollow-twin">Hollow Twin</a></b> (<a href="https://hollow-twin.vercel.app">live demo</a>, <a href="https://hollow-twin.vercel.app/watch/device/">my 3D watch</a>)<br>
 When the power fails underground, it warns each block before it goes dark, shares what's left fairly, and still gets "I'm OK" home. A team build.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://akshaya-pabbisetty.github.io/#mediz"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/mediz.jpg"><img src="video/mediz.webp" alt="MediZ: a doctor picks a medicine, the patient reads a plain-language guide with sources, and looks up their insurer" width="100%"></picture></a>
 <br><br>
 <b><a href="https://github.com/SandeepMadhavarapu/impiricus">MediZ</a></b> (<a href="https://impiricus.vercel.app">live demo</a>)<br>
 Turns an FDA drug label into a plain-language guide a doctor can send to a patient. Every claim links back to the label. A team build at VTHacks 14, in Next.js and TypeScript.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://akshaya-pabbisetty.github.io/#color"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/color.jpg"><img src="video/color.webp" alt="Color Analysis: a sketch of taking a selfie, trying on colors and keeping the ones that suit you" width="100%"></picture></a>
+<a href="https://akshaya-pabbisetty.github.io/#safersync"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/safersync.jpg"><img src="video/safersync.webp" alt="SaferSync: a dashboard of cargo ships, a threat being spotted, and a person approving the response" width="100%"></picture></a>
 <br><br>
-<b>Color Analysis</b> (in progress)<br>
-Take a selfie and find the colors that suit you. I'm working on it with a friend.
+<b>SaferSync</b> (AWS Summit hackathon)<br>
+Watches over a group of cargo ships, spots threats with AI on Amazon Bedrock, and asks a person before anything big happens. I designed the dashboard. A team prototype.
+</td>
+<td width="50%" valign="top">
+<a href="https://akshaya-pabbisetty.github.io/#ihh"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/ihh.jpg"><img src="video/ihh.webp" alt="Immigrant Hall of Honor: a museum site with ten immigrants, the sources behind each story, and a claim being checked" width="100%"></picture></a>
+<br><br>
+<b><a href="https://github.com/SandeepMadhavarapu/ihh-proof-of-arrival">Immigrant Hall of Honor</a></b> (<a href="https://sandeepmadhavarapu.github.io/ihh-proof-of-arrival/">live prototype</a>)<br>
+My team built this new museum a student prototype, Proof of Arrival, one of three winners in its Challenge+X challenge. Now I'm its web development intern.
 </td>
 </tr>
 </table>
 
-Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), EventGenie (an AI event planner) and SaferSync.
+**Working on now:** Color Analysis. Take a selfie and find the colors that suit you. I'm building it with a friend.
+
+Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app) and EventGenie (an AI event planner).
 
 ## What I do in class
 
@@ -107,6 +117,6 @@ Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), E
 
 <br>
 
-The class videos are small recreations, while Hollow Twin and MediZ show the real apps. My class code stays private because of course rules, but if you're interviewing me, I'm happy to walk you through it.
+The class videos are small recreations, while Hollow Twin, MediZ, SaferSync and Proof of Arrival show the real apps. My class code stays private because of course rules, but if you're interviewing me, I'm happy to walk you through it.
 
 <img src="assets/edge.png" alt="" width="100%">
