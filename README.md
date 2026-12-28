@@ -1,20 +1,126 @@
-## Hi, I'm Akshaya! 
+<a href="https://akshaya-pabbisetty.github.io/"><img src="assets/banner.jpg" alt="Akshaya Pabbisetty, CS major and AI researcher" width="100%"></a>
 
-I'm a recent highschool grad working on improving my skillset to break into the software engineering industry!
+<p align="center">
+<a href="https://akshaya-pabbisetty.github.io/"><img src="assets/btn-website.png" alt="Website" height="42"></a>&nbsp;
+<a href="https://www.linkedin.com/in/akshayapabbisetty/"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="42"></a>&nbsp;
+<a href="mailto:akshayapabbisetty@gmail.com"><img src="assets/btn-email.png" alt="Email" height="42"></a>
+</p>
 
-👩🏽‍💻 Sharing my journey as a beginner in software engineering<br/>
-✏️ Computer Science Student at George Mason University<br/>
-💪🏽 It's never too late to start learning!
+<img src="assets/chat.gif" alt="A text conversation. So what do you do? I send practice emergencies to AI residents. Why? So real people never get a confusing one." width="100%">
 
-____
-### Let's Connect!
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="video/about.jpg">
+  <img src="video/about.webp" alt="Windows pop open one by one: CS at George Mason, Honors College, class of 2029. AI researcher. BlogIQ.ai intern. Marketing operations lead for Mason's AI Club. Co-founder of a nonprofit that has taught 150+ students in 30+ countries. Open to internships." width="100%">
+</picture>
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_akshaya.p_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/akshaya-pabbisetty-74a846317) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshayapabbisetty@gmail.com) 
-___
-### 💻 Tech Stack (as of now!):
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+I write Python, Java, C, TypeScript, JavaScript and R, and build with React, AWS and the Gemini API.
 
+## Things I've built
 
-<!--
-**akshaya-pabbisetty/akshaya-pabbisetty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DriftKing-byte/PoliSim"><img src="assets/research.png" alt="Silicon A/B Testing" width="100%"></a>
+<br><br>
+<b><a href="https://github.com/DriftKing-byte/PoliSim">Silicon A/B Testing for Emergency Alerts</a></b><br>
+We had AI "residents" read 17 emergency alerts, each rewritten three ways. Putting the action first gave a small but steady lift in what they remembered.
+</td>
+<td width="50%" valign="top">
+<a href="https://hollow-twin.vercel.app"><img src="assets/hollow-twin.png" alt="Hollow Twin" width="100%"></a>
+<br><br>
+<b><a href="https://github.com/akshaya-pabbisetty/hollow-twin">Hollow Twin</a></b> (<a href="https://hollow-twin.vercel.app">live demo</a>)<br>
+When the power fails underground, it warns each block before it goes dark, shares what's left fairly, and still gets "I'm OK" home. A team build.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://impiricus.vercel.app"><img src="assets/mediz.png" alt="MediZ" width="100%"></a>
+<br><br>
+<b><a href="https://github.com/SandeepMadhavarapu/impiricus">MediZ</a></b> (<a href="https://impiricus.vercel.app">live demo</a>)<br>
+Turns an FDA drug label into a plain-language guide a doctor can send to a patient. Every claim links back to the label. A team build at VTHacks 14, in Next.js and TypeScript.
+</td>
+<td width="50%" valign="top">
+<img src="assets/color-analysis.png" alt="Color Analysis" width="100%">
+<br><br>
+<b>Color Analysis</b> (in progress)<br>
+Take a selfie and find the colors that suit you. I'm working on it with a friend.
+</td>
+</tr>
+</table>
+
+Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app), EventGenie (an AI event planner) and SaferSync.
+
+## What I do in class
+
+<sub>(each card flips open and plays by itself)</sub>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="video/cs367.jpg">
+  <img src="video/cs367.webp" alt="A flashcard for Computer Systems flips open and plays through three projects in C: a memory allocator, a CPU scheduler and a text shell" width="100%">
+</picture>
+
+<details>
+<summary>What I did in each project</summary>
+
+| Project | What I wrote |
+| :-- | :-- |
+| **Memory allocator** | My own `malloc`, `calloc`, `realloc` and `free`. It splits blocks, merges free neighbors and catches leaks. |
+| **CPU scheduler** | Decides which process runs next: critical ones first, then starving ones, then by priority. |
+| **Text shell** | Sends text through other programs, which you can pause, resume or cancel. Built with `fork`, `exec`, pipes and signals. |
+
+</details>
+
+<br>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="video/cs310.jpg">
+  <img src="video/cs310.webp" alt="A flashcard for Data Structures flips open and plays through five projects in Java: a social network, anagrams, a balanced tree, a window manager and the Ant Mill" width="100%">
+</picture>
+
+<details>
+<summary>What I did in each project</summary>
+
+| Project | What I wrote |
+| :-- | :-- |
+| **Social network** | A directed graph that suggests contacts, ranks influencers and finds the shortest path to Paul Erdős. |
+| **Anagrams** | Sorts 43,464 words into 39,304 anagram families with my own hash map and search tree. |
+| **Balanced tree** | A binary search tree that rotates itself to stay balanced (AVL). |
+| **Window manager** | The linked lists and stacks behind windows you can draw on, sort and bring to the front. |
+| **Ant Mill** | A circular array that grows, plus a priority version, driving a swarm of ants. |
+| **Graph editor** | The graph behind an interactive network drawing tool. |
+| **Stacks and queues** | The same deque built twice, once with links and once with arrays. |
+| **Heap tests** | JUnit tests for a priority queue, graded on how many planted bugs they catch. |
+
+</details>
+
+<br>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="video/cs262.jpg">
+  <img src="video/cs262.webp" alt="A flashcard for Low-level C flips open and plays through Minesweeper, a prime number game and lab programs" width="100%">
+</picture>
+
+<details>
+<summary>What I did in each project</summary>
+
+| Project | What I wrote |
+| :-- | :-- |
+| **Minesweeper** | Playable in the terminal at any board size. Empty areas open up on their own. |
+| **Prime of Life** | A number game against the computer, scored on hidden primes. |
+| **Labs** | Small programs that draw shapes, build sentences and read files. |
+
+</details>
+
+<br>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="video/cds101.jpg">
+  <img src="video/cds101.webp" alt="A flashcard for Data in R flips open and shows that carat explains 85 percent of diamond price, clarity 2 percent and cut 0.3 percent" width="100%">
+</picture>
+
+<a href="https://github.com/JDV-GMU/CDS-101_Final_JAD"><b>See this one on GitHub</b></a>. Nearly 54,000 diamonds, a team of three.
+
+<br>
+
+The videos are small recreations. My class code stays private because of course rules, but if you're interviewing me, I'm happy to walk you through it.
 
