@@ -51,11 +51,19 @@ Watches over a group of cargo ships, spots threats with AI on Amazon Bedrock, an
 My team built this new museum a student prototype, Proof of Arrival, one of three winners in its Challenge+X challenge. Now I'm its web development intern.
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://akshaya-pabbisetty.github.io/#rebuild"><picture><source media="(prefers-reduced-motion: reduce)" srcset="video/rebuild.jpg"><img src="video/rebuild.webp" alt="RebuildYou: a phone app asks how you are doing, answers in a chat, makes a plan for the day and tracks habits" width="50%"></picture></a>
+<br><br>
+<b>RebuildYou</b> (PatriotHacks)<br>
+Helps women rebuild their confidence and routines after a breakup. I designed the welcome steps<br>and built the server that connects the chat and journal to AI on Amazon Bedrock. A team build.
+</td>
+</tr>
 </table>
 
 **Working on now:** Color Analysis. Take a selfie and find the colors that suit you. I'm building it with a friend.
 
-Also on my shelf: Gymmis (a workout tracker), RebuildYou (an AI wellness app) and EventGenie (an AI event planner).
+Also on my shelf: Gymmis (a workout tracker) and EventGenie (an AI event planner).
 
 ## What I do in class
 
